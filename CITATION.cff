@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using this metadata."
+type: software
+title: "Word2Vec-iOS: a Swift wrapper for Word2Vec"
+abstract: "An iOS port of the original Word2Vec implementation with a Swift wrapper."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/Word2Vec-iOS"
+license: Apache-2.0
+keywords:
+  - "word2vec"
+  - "word embeddings"
+  - "iOS"
+  - "Swift"
